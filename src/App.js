@@ -46,7 +46,7 @@ const App = () => {
       <Footer style={{
           textAlign: 'center',
         }}>
-        Quiz管理系统 ©2025 Created by xinghe
+        Quiz管理系统 ©2025 Created by yaoyiduo
       </Footer>
     </Layout>
   </>
